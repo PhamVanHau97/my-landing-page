@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pham Van Hau — Senior PHP Developer & Technical Lead based in Ho Chi Minh City, Vietnam." />
+  <title>Pham Van Hau — Senior PHP Developer & Tech Lead</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Haaju Pham</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero" class="section-hero">
+    <div class="hero-inner">
+      <div class="hero-avatar-wrap">
+        <img src="images/avatar.png" alt="Pham Van Hau" class="hero-avatar" />
+      </div>
+      <div class="hero-text">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1>Pham Van Hau</h1>
+        <p class="hero-title">Senior PHP Developer &amp; Technical Lead</p>
+        <p class="hero-sub">5+ years · Ho Chi Minh City, Vietnam</p>
+        <div class="hero-actions">
+          <a href="https://github.com/PhamVanHau97" target="_blank" rel="noopener" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            GitHub
+          </a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="hero-scroll-hint" aria-label="Scroll down">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+    </a>
+  </section>
+
+  <!-- ═══ ABOUT ═══ -->
+  <section id="about" class="section" data-animate>
+    <div class="section-inner">
+      <h2 class="section-title">About Me</h2>
+      <div class="about-body">
+
+        <!-- Left: narrative + meta -->
+        <div class="about-left">
+          <p class="about-tagline">Building systems that scale, teams that ship.</p>
+          <p class="about-text">
+            Technical Lead with <strong>5+ years</strong> of experience designing, developing, and deploying
+            enterprise-scale applications. Proven expertise in <strong>PHP, Yii2, Laravel</strong>, and
+            microservices architecture. Deep background in database design (MySQL, PostgreSQL), DevOps
+            (Docker, CI/CD, Nginx), and cloud deployment on Azure &amp; AWS.
+            Passionate about leading cross-functional teams and delivering systems that run reliably at scale.
+          </p>
+          <div class="about-meta">
+            <div class="meta-item">
+              <span class="meta-label">Location</span>
+              <span>District 8, Ho Chi Minh City</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Languages</span>
+              <span>Vietnamese · English (B1)</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">Status</span>
+              <span class="meta-open">Open to opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: stat cards -->
+        <div class="about-stats">
+          <div class="stat-card" data-animate data-delay="0">
+            <span class="stat-value">5+</span>
+            <span class="stat-label">Years Experience</span>
+          </div>
+          <div class="stat-card" data-animate data-delay="80">
+            <span class="stat-value">2M+</span>
+            <span class="stat-label">Records Handled</span>
+          </div>
+          <div class="stat-card" data-animate data-delay="160">
+            <span class="stat-value">3</span>
+            <span class="stat-label">Major Projects</span>
+          </div>
+          <div class="stat-card" data-animate data-delay="240">
+            <span class="stat-value">7</span>
+            <span class="stat-label">Team Members Led</span>
+          </div>
+          <div class="stat-card stat-card--wide" data-animate data-delay="320">
+            <span class="stat-icon">🌏</span>
+            <span class="stat-desc">Deployed across Vietnam, Singapore &amp; multiple Asian markets</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ SKILLS ═══ -->
+  <section id="skills" class="section section-alt" data-animate>
+    <div class="section-inner">
+      <h2 class="section-title">Skills</h2>
+      <p class="skills-hint">Click any node to explore skills</p>
+      <div class="orbital-skills" id="orbitalSkills"></div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCE ═══ -->
+  <section id="experience" class="section" data-animate>
+    <div class="section-inner">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item" data-animate data-delay="0">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Technical Lead / Senior PHP Developer</h3>
+                <p class="timeline-company">L.C.S Ltd.</p>
+              </div>
+              <div class="timeline-meta">
+                <time class="timeline-period">Sep 2023 – Present</time>
+                <span class="timeline-team">Team of 7</span>
+              </div>
+            </div>
+            <p class="timeline-achievement">
+              🏆 Developed a closed-loop laboratory system covering sample intake, multi-threaded processing,
+              and automated result delivery — adopted across multiple Asian countries, handling
+              <strong>2M+ records</strong> with scalable multi-threaded architecture. Deployed on both
+              cloud (Azure &amp; AWS) and physical customer servers.
+            </p>
+            <p class="timeline-customer">Customer: <strong>GENE SOLUTIONS</strong> (multi-country)</p>
+            <div class="badge-list">
+              <span class="badge">Yii2</span><span class="badge">PHP 7.4/8.3</span>
+              <span class="badge">MariaDB</span><span class="badge">Redis</span>
+              <span class="badge">RabbitMQ</span><span class="badge">Docker</span>
+              <span class="badge">Nginx</span><span class="badge">Azure</span>
+              <span class="badge">AWS</span><span class="badge">GitLab</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-animate data-delay="80">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Team Lead (Mid level)</h3>
+                <p class="timeline-company">L.C.S Ltd.</p>
+              </div>
+              <div class="timeline-meta">
+                <time class="timeline-period">Jul 2021 – Sep 2023</time>
+                <span class="timeline-team">Team of 3</span>
+              </div>
+            </div>
+            <p class="timeline-achievement">
+              🏆 Led implementation of an integrated e-commerce and ERP system processing
+              <strong>1,000+ daily orders</strong>. Designed microservices for multi-tenant platforms,
+              enabling efficient resource sharing and long-term scalability.
+            </p>
+            <p class="timeline-customer">Customer: <strong>SCJ E-commerce &amp; ERP System</strong></p>
+            <div class="badge-list">
+              <span class="badge">Yii2</span><span class="badge">PHP 7.4</span>
+              <span class="badge">MariaDB</span><span class="badge">PostgreSQL</span>
+              <span class="badge">Redis</span><span class="badge">PrestaShop</span>
+              <span class="badge">Docker</span><span class="badge">GitLab</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-animate data-delay="160">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Junior Developer</h3>
+                <p class="timeline-company">L.C.S Ltd.</p>
+              </div>
+              <div class="timeline-meta">
+                <time class="timeline-period">Feb 2020 – Jul 2021</time>
+                <span class="timeline-team">Team of 4</span>
+              </div>
+            </div>
+            <p class="timeline-achievement">
+              🏆 Developed and enhanced an integrated CIS–CRM system enabling <strong>5,000+ callers</strong>
+              and <strong>100+ technical agents</strong> to manage and resolve service requests efficiently.
+            </p>
+            <p class="timeline-customer">Customers: <strong>Suntory Pepsico, FE Credit, VietCredit, Guardian</strong></p>
+            <div class="badge-list">
+              <span class="badge">Yii2</span><span class="badge">PHP 7.1</span>
+              <span class="badge">MariaDB</span><span class="badge">PostgreSQL</span>
+              <span class="badge">MongoDB</span><span class="badge">Oracle</span>
+              <span class="badge">Nginx</span><span class="badge">GitLab</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" data-animate data-delay="240">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Part-time IT Staff</h3>
+                <p class="timeline-company">CUBE TECH Technology Ltd.</p>
+              </div>
+              <div class="timeline-meta">
+                <time class="timeline-period">Mar 2018 – Feb 2020</time>
+              </div>
+            </div>
+            <p class="timeline-achievement">
+              Developed new features using C# MVC, React.js, and React Native. Participated in
+              database analysis &amp; testing for school and educational center clients.
+            </p>
+            <p class="timeline-customer">Customer: <strong>Schools / Educational Centers</strong></p>
+            <div class="badge-list">
+              <span class="badge">ReactJS</span><span class="badge">React Native</span>
+              <span class="badge">.NET C#</span><span class="badge">MSSQL</span>
+              <span class="badge">GraphQL</span><span class="badge">Firebase</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EDUCATION ═══ -->
+  <section id="education" class="section section-alt" data-animate>
+    <div class="section-inner">
+      <h2 class="section-title">Education</h2>
+      <div class="edu-card" data-animate>
+        <div class="edu-icon">🎓</div>
+        <div class="edu-info">
+          <h3>Da Lat University</h3>
+          <p class="edu-degree">Bachelor of Software Engineering</p>
+          <time class="edu-period">October 2015 – January 2020</time>
+        </div>
+        <div class="edu-badge">Software Engineering</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact" class="section" data-animate>
+    <div class="section-inner">
+      <h2 class="section-title">Get In Touch</h2>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="contact-intro">
+            I'm open to new opportunities, collaborations, or just a good tech conversation.
+            Feel free to reach out anytime.
+          </p>
+          <ul class="contact-list">
+            <li>
+              <span class="contact-icon">📧</span>
+              <a href="mailto:phamvanhau30031997@gmail.com">phamvanhau30031997@gmail.com</a>
+            </li>
+            <li>
+              <span class="contact-icon">📱</span>
+              <a href="tel:+840352078086">0352 078 086</a>
+            </li>
+            <li>
+              <span class="contact-icon">📍</span>
+              <span>District 8, Ho Chi Minh City, Vietnam</span>
+            </li>
+            <li>
+              <span class="contact-icon">💼</span>
+              <a href="https://github.com/PhamVanHau97" target="_blank" rel="noopener">github.com/PhamVanHau97</a>
+            </li>
+          </ul>
+        </div>
+        <div class="contact-cta">
+          <p>Ready to build something great together?</p>
+          <a href="mailto:phamvanhau30031997@gmail.com" class="btn btn-primary btn-large">Send an Email</a>
+          <a href="https://github.com/PhamVanHau97" target="_blank" rel="noopener" class="btn btn-outline btn-large">View GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p>© <span class="year"></span> Pham Van Hau. Built with HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
